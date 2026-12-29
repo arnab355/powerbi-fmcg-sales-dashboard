@@ -1,26 +1,38 @@
 # FMCG Sales Performance Dashboard (Power BI)
 
-An interactive Power BI sales intelligence report built for a live analytics assessment, analyzing distributor sales value, tonnage, pricing, regional territories, and brand mix.
+An interactive Power BI sales intelligence report analyzing distributor sales value, tonnage, pricing, territory rankings, and brand mix across unfiltered and cross-filtered views.
 
+## Summary Comparison
+
+| View / Filter | Total Sales Value | Total Sales Ton | Avg Price Per Ton | Key Standout |
+| :--- | ---: | ---: | ---: | :--- |
+| **Unfiltered Overview** | 298.10M | 676.32 | 440.77K | DIPLOMA leads (181.13M / 60.76%), followed by HAPPY COW (31.05M / 10.42%) |
+| **Area: Cumilla** | 84.62M | 195.34 | 433.21K | DIPLOMA accounts for 51.47M (60.82%); Feni & Cumilla lead territories |
+| **Cumilla \| Laksham \| BISCUIT** | 346.53K | 1.47 | 236.24K | BELLEAME-HD (175.93K / 50.77%), BELLEAME-SD (127.12K / 36.68%) |
+
+## Dashboard Previews
+
+### 1. Full Overview (Unfiltered)
 ![Sales Dashboard Overview](assets/sales-dashboard.png)
 
-## Key Highlights
-- **Total Sales Value:** 298.10M
-- **Total Sales Volume:** 676.32 Tons
-- **Average Price / Ton:** 440.77K
-- **Interactive Slicers:** Area (`area_name`), Territory (`teritorry_name`), Brand (`brand_name`), and Category (`category_name`)
+### 2. Regional View — Area: Cumilla
+![Sales Dashboard — Cumilla](assets/sales-dashboard-cumilla.png)
 
-## Dashboard Breakdown
-- **KPI Cards:** Total Sales Value, Total Sales Ton, and Average Price Per Ton.
-- **Time-Series Visuals:** Daily sales column and line charts to spot volume dips, peaks, and short-term trends.
-- **Brand & Category Views:** Bar and donut breakdowns highlighting leaders such as **DIPLOMA** (181.13M / 60.76%) and **HAPPY COW** (31.05M / 10.42%).
-- **Geographic View:** Territory ranking led by **Feni**, **Cumilla**, **Shantinagar**, and **Khilgaon**.
+### 3. Drill-Down View — Area: Cumilla | Territory: Laksham | Category: BISCUIT
+![Sales Dashboard — Laksham & Biscuit](assets/sales-dashboard-laksham-biscuit.png)
 
-## Repository Contents
-- `fmcg-sales-dashboard.pbix` — Power BI report file with data model, measures, and visuals.
-- `assets/sales-dashboard.png` — Dashboard preview screenshot.
-- `README.md` — Project documentation.
+## Interactive Slicers & Visuals
+- **Slicers:** `area_name`, `teritorry_name`, `brand_name`, `category_name`
+- **KPI Cards:** Total Sales Value, Total Sales Ton, Avg Price Per Ton
+- **Charts:** Daily sales column and line charts, brand bar & donut charts, and territory bar chart
 
-## Notes & Data Caveats
-- Source column naming retains the dataset's original spelling (`teritorry_name`).
-- If you still need to finish any remaining live-test deliverables (such as a dedicated forecast view or Excel/PivotTable parity checks), add them as separate pages or a `docs/` checklist.
+## Repository Structure
+- `fmcg-sales-dashboard.pbix` — Power BI report, data model, and DAX measures
+- `assets/sales-dashboard.png` — Unfiltered dashboard capture
+- `assets/sales-dashboard-cumilla.png` — Cumilla-filtered capture
+- `assets/sales-dashboard-laksham-biscuit.png` — Laksham + Biscuit drill-down capture
+- `README.md` — Project documentation
+
+## Notes & Caveats
+- Source column names retain the dataset's original spelling (`teritorry_name`).
+- Raw source workbooks (`.xlsx`) are excluded from the repository to keep it lightweight.
